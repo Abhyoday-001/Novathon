@@ -1,0 +1,21 @@
+id,name,email,total_orders,total_spent,first_purchase_date,last_purchase_date,avg_order_value
+1,Arjun Mehta,arjun.mehta@email.com,45,67500,2022-01-15,2025-12-20,1500
+2,Priya Sharma,priya.sharma@email.com,38,57000,2022-03-10,2025-11-05,1500
+3,Rohan Kapoor,rohan.kapoor@email.com,52,104000,2021-06-22,2026-01-15,2000
+4,Sneha Patel,sneha.patel@email.com,12,9600,2023-08-01,2024-06-10,800
+5,Vikram Singh,vikram.singh@email.com,60,150000,2021-01-05,2026-02-28,2500
+6,Ananya Reddy,ananya.reddy@email.com,8,4800,2024-01-20,2024-09-15,600
+7,Karan Joshi,karan.joshi@email.com,30,45000,2022-05-18,2025-08-12,1500
+8,Meera Nair,meera.nair@email.com,22,33000,2023-02-14,2025-06-30,1500
+9,Aditya Gupta,aditya.gupta@email.com,65,162500,2020-11-01,2026-03-01,2500
+10,Divya Iyer,divya.iyer@email.com,5,2500,2024-06-15,2024-10-20,500
+11,Rahul Verma,rahul.verma@email.com,40,80000,2021-09-10,2026-01-25,2000
+12,Ishita Bose,ishita.bose@email.com,15,12000,2023-04-05,2024-11-18,800
+13,Siddharth Rao,siddharth.rao@email.com,28,42000,2022-07-20,2025-10-05,1500
+14,Kavya Menon,kavya.menon@email.com,3,1200,2025-01-10,2025-03-15,400
+15,Nikhil Desai,nikhil.desai@email.com,55,137500,2020-08-15,2026-02-20,2500
+16,Tanvi Kulkarni,tanvi.kulkarni@email.com,18,14400,2023-01-25,2025-04-10,800
+17,Aman Choudhary,aman.choudhary@email.com,35,70000,2022-02-28,2025-07-22,2000
+18,Riya Saxena,riya.saxena@email.com,10,6000,2024-03-12,2025-01-08,600
+19,Harsh Pandey,harsh.pandey@email.com,48,120000,2021-04-18,2026-02-10,2500
+20,Pooja Tiwari,pooja.tiwari@email.com,7,3500,2024-09-01,2025-05-20,500
